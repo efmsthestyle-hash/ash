@@ -1,0 +1,171 @@
+:root {
+  --font-family: "Poppins", sans-serif;
+ --second-family: "PT Sans", sans-serif;
+--primary-colour:#fc0;
+--text-colour:#353535;
+}
+
+.container{
+    max-width: 1196px;
+    margin: auto;
+
+}
+.row{
+display: flex;
+flex-wrap: wrap;
+
+}
+.doc{
+display: inline-block;
+
+}
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+h1,h2,h3,h4,h5,h6,ul,ol,p,span{
+margin: 0;
+padding: 0;
+
+}
+
+ul,ol{
+list-style: none;
+
+}
+a{
+text-decoration: none;
+
+}
+body{
+    font-family: var(--font-family);
+    color: var(--text-colour);
+}
+/* commmon css end */
+#navbarSupportedContent ul li a{
+font-weight: 500;
+font-size: 15px;
+line-height: 200%;
+ color: var(--text-colour);
+ padding: 18px 28px 5px;
+ border-bottom: 1px solid transparent;
+}
+#navbarSupportedContent ul li .active,
+#navbarSupportedContent ul li a:hover{
+    border-color: var(--text-colour)
+}
+@media (min-width:320px) and (max-width:575px) {
+    #navbarSupportedContent ul li a{
+        border: none;
+    }
+    #navbarSupportedContent ul li .active{
+        color: var(--primary-colour);
+    }
+}
+
+
+
+
+
+
+
+.doc{
+    
+}
+.docImg{
+  text-align: right;
+
+}
+.docImg img{
+     max-width: 100%;
+}
+
+.doc p{
+font-family: var(--font-family);
+font-weight: 400;
+font-size: 24px;
+color: var(--text-colour);
+
+}
+.doc img{
+padding-left: 38px;
+
+}
+
+.doc h1{
+font-family: var(--second-family);
+font-weight: 700;
+font-size: 64px;
+color: var(--text-colour);
+
+}
+#ff{
+padding: 119px 0 19px;
+
+
+}
+#pg{
+padding: 21px 0 53px;
+
+
+}
+
+#btn{
+font-family: var(--font-family);
+font-weight: 600;
+font-size: 20px;
+line-height: 180%;
+background-color: var(--primary-colour);
+border-radius: 18px;
+border-color: transparent;
+padding: 10px;
+margin: auto;
+
+}
+#btn p{
+font-family: var(--font-family);
+font-weight: 600;
+font-size: 15px;
+line-height: 180%;
+color: #fff;
+background-color: var(--primary-colour);
+
+}
+
+#btnd{
+font-family: var(--font-family);
+font-weight: 500;
+font-size: 20px;
+line-height: 180%;
+color: #353535;
+border-radius: 18px;
+border-color: darkslategray;
+padding: 10px;
+margin-left: 20px;
+background-color: #fff;
+
+}
+
+#btnd p{
+font-family: var(--font-family);
+font-weight: 500;
+font-size: 15px;
+line-height: 180%;
+color: #353535;
+
+
+
+}
+#btnd img{
+padding-left: 6px;
+
+}
+.docImg img{
+width: 400px;
+
+}
+#main{
+display: flex;
+
+}
